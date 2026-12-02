@@ -54,7 +54,7 @@ you find this package useful, please cite the preprint available on
 
 ## Article code
 
-Notebooks used for data analyses present in the paper are available here [biorxiv](https://github.com/leomorelli/HiCONA_code)
+Notebooks used for data analyses present in the paper are available [here](https://github.com/leomorelli/HiCONA_code)
 
 ## Contributing
 
