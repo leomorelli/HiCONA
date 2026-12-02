@@ -49,8 +49,8 @@ API documentation can be found [here](https://hicona.readthedocs.io/en/latest/).
 ## Citing
 
 Reference to the publication will be available soon. For the time being, if 
-you find this package useful, please cite it by providing the link to 
-[this page](https://github.com/leomorelli/HiCONA).
+you find this package useful, please cite the preprint available on 
+[biorxiv](https://www.biorxiv.org/content/10.64898/2026.10.28.762220v1).
 
 ## Contributing
 
