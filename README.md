@@ -52,6 +52,10 @@ Reference to the publication will be available soon. For the time being, if
 you find this package useful, please cite the preprint available on 
 [biorxiv](https://www.biorxiv.org/content/10.64898/2026.10.28.762220v1).
 
+## Article code
+
+Notebooks used for data analyses present in the paper are available here [biorxiv](https://github.com/leomorelli/HiCONA_code)
+
 ## Contributing
 
 Contributing guidelines will be available soon.
