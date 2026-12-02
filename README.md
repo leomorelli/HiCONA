@@ -11,6 +11,17 @@ network analysis on genomic contact maps. HiCONA provides functionalities for
 I/O, graph creation and manipulation, plotting and overall a customizable
 interface which can be used with the provided methods or user-defined ones.
 
+## Requirements
+The software has been tested on `MacOS` and `Linux` latest operating systems.
+-     python (>=3)
+-     cooler(0.10.3)
+-     polars (1.24.9)
+-     pyarrow (19.0.1)
+-     bioframe (0.7.2)
+-     seaborn (0.13.2)
+-     coolbox (0.4.0)
+-     graph-tool (2.92)
+
 ## Installation
 
 HiCONA requires Python ≥3.10 and is supported on Linux and macOS only.
